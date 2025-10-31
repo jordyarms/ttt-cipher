@@ -1,20 +1,5 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 20px;
-  background-color: #f9f9f9;
-}
-
-h1 {
-  text-align: center;
-  margin-bottom: 20px;
-}
-
-p {
-  text-align: center;
-  margin: 1rem auto;
-  max-width: 960px;
-}
+/* Application-specific styles for TTT Cipher */
+/* Pico CSS handles basic styling for body, headings, paragraphs, etc. */
 
 .filter-container {
   text-align: center;
@@ -29,9 +14,9 @@ p {
 }
 
 .pattern-card {
-  background: white;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+  background: var(--pico-card-background-color, white);
+  border: 1px solid var(--pico-card-border-color, #ccc);
+  border-radius: var(--pico-border-radius, 5px);
   padding: 1rem;
   text-align: center;
   position: relative;
@@ -43,7 +28,7 @@ p {
   justify-content: space-between;
   font-size: 0.9em;
   font-weight: bold;
-  color: #666666;
+  color: var(--pico-muted-color, #666666);
 }
 
 .pattern-grid {
@@ -60,7 +45,7 @@ p {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #ddd;
+  border: 1px solid var(--pico-muted-border-color, #ddd);
   font-size: 1.5em;
 }
 
@@ -77,7 +62,7 @@ p {
 .metadata {
   margin-top: 0.5rem;
   font-size: 0.9em;
-  color: #666666;
+  color: var(--pico-muted-color, #666666);
 }
 
 .tags {
@@ -90,7 +75,7 @@ p {
 
 .tag {
   padding: 3px 6px;
-  background-color: #f0f0f0;
+  background-color: var(--pico-secondary-background, #f0f0f0);
   border-radius: 3px;
   font-size: 0.9em;
 }
@@ -102,8 +87,8 @@ p {
 
 .dropdown select {
   padding: 8px 12px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #fff;
+  border: 1px solid var(--pico-muted-border-color, #ddd);
+  border-radius: var(--pico-border-radius, 5px);
+  background-color: var(--pico-background-color, #fff);
   cursor: pointer;
 }
